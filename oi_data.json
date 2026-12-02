@@ -382,17 +382,17 @@
       "deliv_pct": 24.88
     },
     {
-      "symbol": "DIXON",
-      "last_close": 13049.0,
-      "open": 13150.0,
-      "high": 13494.0,
-      "low": 13101.0,
-      "close": 13300.0,
-      "price_chg": 1.92,
-      "oi": 1940750,
-      "oi_chg": -25800,
+      "symbol": "ABB",
+      "last_close": 7313.0,
+      "open": 7250.0,
+      "high": 7388.0,
+      "low": 7250.0,
+      "close": 7340.0,
+      "price_chg": 0.37,
+      "oi": 1567375,
+      "oi_chg": -20875,
       "oi_chg_pct": -1.31,
-      "deliv_pct": 29.2
+      "deliv_pct": 49.96
     }
   ],
   "long_unwinding": [
