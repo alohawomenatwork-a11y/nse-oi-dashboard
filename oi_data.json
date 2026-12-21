@@ -475,19 +475,6 @@
       "deliv_pct": 60.83
     },
     {
-      "symbol": "SHRIRAMFIN",
-      "last_close": 889.0,
-      "open": 889.15,
-      "high": 895.8,
-      "low": 878.0,
-      "close": 883.9,
-      "price_chg": -0.57,
-      "oi": 40615575,
-      "oi_chg": -1037850,
-      "oi_chg_pct": -2.49,
-      "deliv_pct": 58.85
-    },
-    {
       "symbol": "CAMS",
       "last_close": 745.9,
       "open": 743.55,
@@ -499,6 +486,19 @@
       "oi_chg": -259050,
       "oi_chg_pct": -2.49,
       "deliv_pct": 34.01
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "last_close": 889.0,
+      "open": 889.15,
+      "high": 895.8,
+      "low": 878.0,
+      "close": 883.9,
+      "price_chg": -0.57,
+      "oi": 40615575,
+      "oi_chg": -1037850,
+      "oi_chg_pct": -2.49,
+      "deliv_pct": 58.85
     },
     {
       "symbol": "INDUSINDBK",
