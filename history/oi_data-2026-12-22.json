@@ -369,19 +369,6 @@
       "deliv_pct": 49.26
     },
     {
-      "symbol": "ADANIENT",
-      "last_close": 2265.8,
-      "open": 2278.0,
-      "high": 2287.9,
-      "low": 2251.8,
-      "close": 2268.3,
-      "price_chg": 0.11,
-      "oi": 32151141,
-      "oi_chg": -426729,
-      "oi_chg_pct": -1.31,
-      "deliv_pct": 41.6
-    },
-    {
       "symbol": "LICI",
       "last_close": 407.0,
       "open": 405.85,
@@ -393,6 +380,19 @@
       "oi_chg": -627200,
       "oi_chg_pct": -1.31,
       "deliv_pct": 64.64
+    },
+    {
+      "symbol": "ADANIENT",
+      "last_close": 2265.8,
+      "open": 2278.0,
+      "high": 2287.9,
+      "low": 2251.8,
+      "close": 2268.3,
+      "price_chg": 0.11,
+      "oi": 32151141,
+      "oi_chg": -426729,
+      "oi_chg_pct": -1.31,
+      "deliv_pct": 41.6
     }
   ],
   "long_unwinding": [
