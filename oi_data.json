@@ -356,19 +356,6 @@
       "deliv_pct": 41.19
     },
     {
-      "symbol": "CROMPTON",
-      "last_close": 214.41,
-      "open": 214.55,
-      "high": 221.2,
-      "low": 211.95,
-      "close": 218.69,
-      "price_chg": 2.0,
-      "oi": 78035650,
-      "oi_chg": -2089425,
-      "oi_chg_pct": -2.61,
-      "deliv_pct": 29.99
-    },
-    {
       "symbol": "BOSCHLTD",
       "last_close": 2765.0,
       "open": 2760.0,
@@ -380,6 +367,19 @@
       "oi_chg": -186000,
       "oi_chg_pct": -2.61,
       "deliv_pct": 18.46
+    },
+    {
+      "symbol": "CROMPTON",
+      "last_close": 214.41,
+      "open": 214.55,
+      "high": 221.2,
+      "low": 211.95,
+      "close": 218.69,
+      "price_chg": 2.0,
+      "oi": 78035650,
+      "oi_chg": -2089425,
+      "oi_chg_pct": -2.61,
+      "deliv_pct": 29.99
     },
     {
       "symbol": "LUPIN",
