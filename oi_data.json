@@ -66,30 +66,17 @@
       "deliv_pct": 79.52
     },
     {
-      "symbol": "GROWW",
-      "last_close": 245.31,
-      "open": 246.8,
-      "high": 253.88,
-      "low": 240.02,
-      "close": 253.88,
-      "price_chg": 3.49,
-      "oi": 3249400,
-      "oi_chg": 3249400,
+      "symbol": "WOCKPHARMA",
+      "last_close": 2237.0,
+      "open": 2252.0,
+      "high": 2358.0,
+      "low": 2234.0,
+      "close": 2313.1,
+      "price_chg": 3.4,
+      "oi": 408600,
+      "oi_chg": 408600,
       "oi_chg_pct": 0.0,
-      "deliv_pct": 48.68
-    },
-    {
-      "symbol": "HBLENGINE",
-      "last_close": 740.25,
-      "open": 742.2,
-      "high": 761.0,
-      "low": 723.3,
-      "close": 761.0,
-      "price_chg": 2.8,
-      "oi": 218400,
-      "oi_chg": 218400,
-      "oi_chg_pct": 0.0,
-      "deliv_pct": 42.17
+      "deliv_pct": 34.25
     },
     {
       "symbol": "LENSKART",
@@ -105,17 +92,30 @@
       "deliv_pct": 68.93
     },
     {
-      "symbol": "WOCKPHARMA",
-      "last_close": 2237.0,
-      "open": 2252.0,
-      "high": 2358.0,
-      "low": 2234.0,
-      "close": 2313.1,
-      "price_chg": 3.4,
-      "oi": 408600,
-      "oi_chg": 408600,
+      "symbol": "HBLENGINE",
+      "last_close": 740.25,
+      "open": 742.2,
+      "high": 761.0,
+      "low": 723.3,
+      "close": 761.0,
+      "price_chg": 2.8,
+      "oi": 218400,
+      "oi_chg": 218400,
       "oi_chg_pct": 0.0,
-      "deliv_pct": 34.25
+      "deliv_pct": 42.17
+    },
+    {
+      "symbol": "GROWW",
+      "last_close": 245.31,
+      "open": 246.8,
+      "high": 253.88,
+      "low": 240.02,
+      "close": 253.88,
+      "price_chg": 3.49,
+      "oi": 3249400,
+      "oi_chg": 3249400,
+      "oi_chg_pct": 0.0,
+      "deliv_pct": 48.68
     }
   ],
   "fresh_shorts": [
@@ -475,19 +475,6 @@
       "deliv_pct": 60.12
     },
     {
-      "symbol": "SBICARD",
-      "last_close": 530.0,
-      "open": 531.0,
-      "high": 540.0,
-      "low": 518.55,
-      "close": 520.7,
-      "price_chg": -1.75,
-      "oi": 21918400,
-      "oi_chg": -4728800,
-      "oi_chg_pct": -17.75,
-      "deliv_pct": 63.05
-    },
-    {
       "symbol": "MUTHOOTFIN",
       "last_close": 2490.4,
       "open": 2460.0,
@@ -499,6 +486,19 @@
       "oi_chg": -1594450,
       "oi_chg_pct": -17.75,
       "deliv_pct": 56.31
+    },
+    {
+      "symbol": "SBICARD",
+      "last_close": 530.0,
+      "open": 531.0,
+      "high": 540.0,
+      "low": 518.55,
+      "close": 520.7,
+      "price_chg": -1.75,
+      "oi": 21918400,
+      "oi_chg": -4728800,
+      "oi_chg_pct": -17.75,
+      "deliv_pct": 63.05
     },
     {
       "symbol": "IOC",
