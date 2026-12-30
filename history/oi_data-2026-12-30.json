@@ -79,19 +79,6 @@
       "deliv_pct": 48.68
     },
     {
-      "symbol": "WOCKPHARMA",
-      "last_close": 2237.0,
-      "open": 2252.0,
-      "high": 2358.0,
-      "low": 2234.0,
-      "close": 2313.1,
-      "price_chg": 3.4,
-      "oi": 408600,
-      "oi_chg": 408600,
-      "oi_chg_pct": 0.0,
-      "deliv_pct": 34.25
-    },
-    {
       "symbol": "HBLENGINE",
       "last_close": 740.25,
       "open": 742.2,
@@ -116,6 +103,19 @@
       "oi_chg": 1629075,
       "oi_chg_pct": 0.0,
       "deliv_pct": 68.93
+    },
+    {
+      "symbol": "WOCKPHARMA",
+      "last_close": 2237.0,
+      "open": 2252.0,
+      "high": 2358.0,
+      "low": 2234.0,
+      "close": 2313.1,
+      "price_chg": 3.4,
+      "oi": 408600,
+      "oi_chg": 408600,
+      "oi_chg_pct": 0.0,
+      "deliv_pct": 34.25
     }
   ],
   "fresh_shorts": [
@@ -475,19 +475,6 @@
       "deliv_pct": 60.12
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "last_close": 2490.4,
-      "open": 2460.0,
-      "high": 2486.4,
-      "low": 2398.6,
-      "close": 2420.0,
-      "price_chg": -2.83,
-      "oi": 7388425,
-      "oi_chg": -1594450,
-      "oi_chg_pct": -17.75,
-      "deliv_pct": 56.31
-    },
-    {
       "symbol": "SBICARD",
       "last_close": 530.0,
       "open": 531.0,
@@ -499,6 +486,19 @@
       "oi_chg": -4728800,
       "oi_chg_pct": -17.75,
       "deliv_pct": 63.05
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "last_close": 2490.4,
+      "open": 2460.0,
+      "high": 2486.4,
+      "low": 2398.6,
+      "close": 2420.0,
+      "price_chg": -2.83,
+      "oi": 7388425,
+      "oi_chg": -1594450,
+      "oi_chg_pct": -17.75,
+      "deliv_pct": 56.31
     },
     {
       "symbol": "IOC",
